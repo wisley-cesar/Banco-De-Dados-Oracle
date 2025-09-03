@@ -1,0 +1,68 @@
+
+-- Ordenando pela da data de nascimento pegando do menor para o maior ASC.
+
+SELECT 
+    *
+FROM TABELA_DE_CLIENTES 
+ORDER BY DATA_DE_NASCIMENTO
+ASC;
+
+-- Ele funciona também se o asc ele sube entende que é do menos para o maior por padrão.
+SELECT 
+    *
+FROM TABELA_DE_CLIENTES 
+ORDER BY DATA_DE_NASCIMENTO;
+
+-- Ordenando a data de nascimento do maior para o menor.
+SELECT 
+*
+FROM TABELA_DE_CLIENTES
+ORDER BY DATA_DE_NASCIMENTO 
+DESC;
+
+-- Ordenando o nomes de em ordem alfabética so que de traz para frente.
+SELECT 
+*
+FROM TABELA_DE_CLIENTES
+ORDER BY NOME 
+DESC;
+
+
+
+SELECT 
+    * 
+FROM TABELA_DE_PRODUTOS
+ORDER BY PRECO_DE_LISTA;
+
+SELECT 
+    *   
+FROM TABELA_DE_PRODUTOS
+ORDER BY PRECO_DE_LISTA
+DESC;
+
+-- Ordenando os produtos pela embalagem e depois pelos nome do produto em ordem alfabética
+SELECT * FROM TABELA_DE_PRODUTOS ORDER BY EMBALAGEM, NOME_DO_PRODUTO;
+
+-- Outros exemplos
+SELECT * FROM TABELA_DE_PRODUTOS ORDER BY EMBALAGEM DESC, NOME_DO_PRODUTO ;
+
+SELECT * FROM TABELA_DE_PRODUTOS ORDER BY EMBALAGEM DESC, NOME_DO_PRODUTO DESC;
+
+SELECT * FROM TABELA_DE_PRODUTOS ORDER BY EMBALAGEM , NOME_DO_PRODUTO DESC;
+
+
+
+SELECT
+ * 
+FROM TABELA_DE_PRODUTOS 
+WHERE NOME_DO_PRODUTO LIKE '%Linha Refrescante% %Morango/Limao%'
+AND TAMANHO = '1 Litro'
+ORDER BY PRECO_DE_LISTA DESC;
+
+
+SELECT 
+* 
+FROM ITENS_NOTAS_FISCAIS 
+WHERE CODIGO_DO_PRODUTO = '1101035'
+ORDER BY QUANTIDADE DESC;
+
